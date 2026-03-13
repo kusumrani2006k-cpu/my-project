@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+         height: 200px;
+         width: 500px;
+         border: 2px solid black;
+         margin: 100px auto;
+          box-shadow:  10px 10px 5px black;}
+
+        
+    .mainchild{
+      height: 100px;
+      width: 100px;
+      background-color: aquamarine;
+      border: 2px solid black;
+      border-radius:  50px;
+      position: absolute;
+      animation: anim 5s linear 2s infinite alternate-reverse;
+      animation-fill-mode: both;
+      background-image: url(flawar.jpg);
+      background-size: cover;
+      top: 200px;
+
+
+      }
+      p{
+        font-size: 100px;
+        color: red;
+      }
+      .main2{
+        height: 200px;
+        width: 200px;
+        background-color: rgb(248, 64, 64);
+        margin:200px auto;
+        animation: a;
+        animation-duration: 4s;
+        animation-iteration-count: infinite;
+        animation-duration: reverse;
+
+      }
+      @keyframes a{
+        0%{
+            background-color: yellow;
+        }
+            20%{
+                background-color: brown;
+
+            }
+            40%{
+                background-color: blue;
+            }
+            60%{
+                background-color: rgb(178, 212, 182);
+            }
+            80%{
+                background-color: rgb(230, 53, 59);
+            }
+            100%{
+                background-color: rgb(165, 118, 105);
+            }
+
+              }
+              .scale{
+                height: 200px;
+                width: 200px;
+                margin: 100px auto;
+                background-color: blue;
+                border-radius: 50px;
+                transition: 6s;
+
+              }
+              .scale:hover{
+                background-color: blanchedalmond;
+                cursor: pointer;
+                scale: cale(2);
+
+              }
+              @keyframes anim {
+                   form{
+                    transform: translate(400px);
+                   }     
+                   to{
+                    transform: translate(400px);
+                   }   
+                   
+                    
+                         
+              }
+      </style>
+</head>
+<body>
+    <div class="main">
+           <div class="mainchild"></div>
+         </div>
+          <div class="main2">
+         </div>
+         <div style="height: 400px; width: 600px; text-align: center; justify-content: center; border: 2px solid red; display: inline; relative;">
+          <div style="height: 200px; width: 200px; z-index: 5; background-color: rgb(35, 178, 40); border: 2px solid rgb(178, 212, 182); border: 2px solid rgb(35, 178, 40);">
+            <div style="height: 200px; width: 200px;  z-index: 30; background-color: rgb(230, 53, 59); border: 2px solid orange; 
+            background-color: blue; position: absolute;">2</div>
+            <div style="height: 200px; width: 200px; z-index: 50; background-color: aquamarine; border: 2px solid yellow;
+            background-color:rgb(35, 178, 40);position: absolute;">3</div>
+            </div>
+            <div class="scle">
+                
+            </div>
+        </body>
+            </html>
+
+

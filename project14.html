@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .main{
+        height: 600px;
+        width: 500px;
+        border: 1px solid red;
+        box-shadow: 3px 3px 10px red;
+        margin: auto;
+        background-color: antiquewhite;
+       
+       
+
+    }
+     .heading{
+        width: 100%;
+        text-align: center;
+        margin: auto;
+        text-shadow: 2PX 3PX 10PX blue;
+
+    }
+    nav{
+        width: 100%;
+        text-align: center;
+        margin: auto;
+        gap: 20px;
+        
+
+    }
+   
+    .box1{
+        width: 100%;
+        margin: auto;
+        text-align: center;
+        gap: 20px;
+    }
+    .box2{
+        width: 100%;
+        margin: auto;
+        text-align: center;
+    }
+    .box3{
+        width: 100%;
+        margin: auto;
+        text-align: center;
+    }
+    .sub{
+        margin-top: 40px;
+        margin-left: 20px;
+        width:30px;
+        float: left;
+    }
+</style>
+
+
+
+
+</head>
+
+
+<body>
+<form>
+    <div class="main">
+        <nav> 
+            <div class="heading"><h1>RESISTRATION FORM</h1></div>
+            
+
+    
+
+        <div class="box1">
+            <label for="name">name</label>
+            <input type="text" onclick="kkk()" id="sss" placeholder="name">
+            <label for="name">last name</label>
+            <input type="text" onclick="hhh()" id="mmm" placeholder="lastname">
+
+
+        </div><br><br><br>
+        <div class="box2">
+              <label for="date">date of birth</label>
+            <input type="date" onclick="uuu()" id="rose" placeholder="date of birth">
+            <label for="name">pin code</label>
+            <input type="number" onclick="zzz()" id="bbb" placeholder="pin code">
+
+
+        </div><br><br><br>
+        <div class="box3">
+            <label for="name">mobile no</label>
+            <input type="number"/>
+            <label for="name">gender</label>
+            <input type="radio" name="gender">male
+            <input type="radio" name="gender">female
+             
+
+
+        </div><br><br>
+        <textarea name="" id="textar">address</textarea><br><br>
+        <div class="box4">
+            <label for="name">Details</label>
+            <input type="text" style="width: 80%; height: 70px; border-radius: 10px; "/>
+          
+             
+
+
+        </div>
+
+        <div class="sub"><input type="submit"></div>
+
+        </nav>         
+     </div>
+
+</form>
+
+    
+</body>
+<script>
+    function kkk(){
+        let A= prompt("enter your name","");
+        document.getElementById('sss').value=A;
+
+    }
+     function hhh(){
+        let y= prompt("enter your name","");
+        document.getElementById('mmm').value=y;
+     }
+      function uuu(){
+        let x= prompt("enter of birth","");
+        document.getElementById('rose').value=x;
+      }
+       function zzz(){
+        let z= prompt("pine code","");
+        document.getElementById('bbb').value=z;
+       }
+
+
+    
+</script>
+</html>
+
+
+    
+

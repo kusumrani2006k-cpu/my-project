@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            height: 200px;
+            width: 300px;
+            border-radius: 50px;
+
+        }
+
+    </style>
+    
+
+    
+</head>
+<body bgcolor="red">
+    <form>
+        <div class="main">
+        <table align="centet" width="700" cellpadding="10">
+            <tr>
+                <td colspan="2" align="center">
+                    <h1>student registration form</h1>
+
+                </td>
+            </tr>
+            <tr>
+                <td> student name:
+             
+             <input type="text" onclick="first()"id="jhk" placeholder="first name">
+
+             <input type="text" onclick="last()" id="kusum" placeholder="last name">
+
+            </td>
+        </tr>
+        <tr>
+
+            <td>father,s name:</td>
+            <td><input type="text" onclick="fath()"id="mmm" size="50"></td>
+            </tr>
+
+            <tr>
+               <td>date of birth:</td>
+               <td>
+                <input type="text" onclick="date()"id="nnn" size="3" placeholder="date">
+                  <input type="text" size="3" placeholder="month" onclick="month()"id="rrr" placeholder="date of month">  
+                    <input type="text" size="8" placeholder="year">
+                    <i>(DD-MM-YYYY)</i>  
+               </td>
+            </tr>
+            <tr>
+                <td>mobile no.:</td>
+                <td>
+
+                    <input type="tel" size="1" value="+91">
+                    <input type="tel" size="42">
+
+                </td>
+            </tr>
+            <tr>
+                <td>Email id :</td>
+                <td>
+                    <input type="email" size="50">
+                </td>
+            </tr>
+            <tr>
+                <td>password</td>
+                <td>
+                    <input type="password" size="50">
+                </td>
+            </tr>
+            <tr>
+                <td>gender:</td>
+                <td>
+                    <input type="radio" name="g">male
+                    <input type="radio" name="g">female
+
+                </td>
+            </tr>
+            <tr>
+                <td>department:</td>
+                <td>
+                    <input type="chackbox">CSE
+                    <input type="checkbox">IF
+                    <input type="chackbox">ECE
+                    <input type="checkbox">CICIL
+                    <input type="chackbox">MECH
+                    
+
+                </td>
+            </tr>
+            <tr>
+                <td>choose corse:</td><td>
+                    <select name="course">
+                        <option name="">---select---</option>
+                    
+                    <option name="">python</option>
+                     <option name="">node</option>
+                      <option name="">java</option>
+                       <option name="">python</option>
+                        <option name="">php</option> 
+
+                </section>
+                
+            </tr>
+            <tr>
+                <td>student photo:</td>
+                <td><input type="file" name="date" size=""></td>
+                
+             </tr>
+             <tr>
+                 <td>city:</td>
+                 <td><input type="text"></td>
+             </td>
+                 </tr>
+                 <tr>
+                    <td>address:</td>
+                  <td><input type="text"></td>
+                </td>
+                 </tr>
+                 <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="register">
+                    
+                </td>
+                 </tr>
+                   </div>
+                   <label>
+                   
+                </form>
+              </body>
+            <script>
+                function first(){
+                    let x=prompt("first name","");
+                    document.getElementById('jhk').value=x;
+
+                }
+                function last(){
+                    let y=prompt("last name","");
+                    document.getElementById('kusum').value=y;
+                }
+                function fath(){
+                    let a=prompt("father,s name","");
+                    document.getElementById('mmm').value=a;
+                }
+                    function date(){
+                    let z=prompt("date of birth","");
+                    document.getElementById('nnn').value=z;
+                }
+                function month(){
+                    let z=prompt("date of birth","");
+                    document.getElementById('rrr').value=z;
+                }
+            </script>
+           </html>
+    </style>
